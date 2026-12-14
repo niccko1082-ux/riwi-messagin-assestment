@@ -21,3 +21,6 @@ dist/
 # Artefactos locales de sesiones de navegador/skills
 .playwright-mcp/
 graphify-out/
+
+# Variables de entorno locales (usar .env.example como plantilla)
+.env
